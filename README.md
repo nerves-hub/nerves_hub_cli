@@ -1,6 +1,8 @@
 # NervesCloud and NervesHub CLI
 
-The recommended CLI tool for working with [NervesCloud](https://nervescloud.com) and self-hosted [NervesHub](https://github.com/nerves-hub/nerves_hub_web) platforms.
+This library has been deprecated. For CLI usage of NervesHub we recommend [nh](https://github.com/nerves-hub/nh).
+
+The legacy CLI tool for working with [NervesCloud](https://nervescloud.com) and self-hosted [NervesHub](https://github.com/nerves-hub/nerves_hub_web) platforms.
 
 Features include:
 
